@@ -36,15 +36,4 @@ graph TD
 | `860909` | Organiser |
 | *All other IDs* | Attendee |
 
-## Setup Instructions
 
-1. **Download the Blueprint**: Save the sanitized `blueprint.json` scenario file from this repository to your computer.
-2. **Import into Make.com**:
-   * Create a new scenario in Make.com.
-   * Click the **More (`...`)** menu in the bottom toolbar and select **Import Blueprint**.
-   * Upload the `blueprint.json` file.
-3. **Configure Credentials**:
-   * **Module 2 (Webhook)**: Select or create your Pretix webhook connection.
-   * **Module 5 (Pretix HTTP Request)**: Replace `YOUR_PRETIX_API_TOKEN` in the `Authorization` header with your live Pretix API token.
-   * **Module 4 (Let's Get Digital HTTP Request)**: Replace `YOUR_LETS_GET_DIGITAL_API_TOKEN` in the `X-API-TOKEN` header with your live Let's Get Digital API token.
-4. **Activate**: Save the scenario and toggle **Scheduling** to **ON**.
