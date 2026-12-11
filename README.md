@@ -20,7 +20,7 @@ graph TD
 
 ## How It Works
 
-1. **Webhook Trigger (`gateway:CustomWebHook`)**: Listens for new order notifications from Pretix (`2026-cds-ai-context-singapore-pretix-leads`).
+1. **Webhook Trigger (`gateway:CustomWebHook`)**: Listens for new order notifications from Pretix (`2026-event-name`).
 2. **Fetch Order Data (`http:MakeRequest`)**: Calls the Pretix API using the incoming `organizer`, `event`, and `code` parameters to retrieve the full order payload and survey responses.
 3. **Iterate Attendees (`builtin:BasicFeeder`)**: Splits the `positions` array so multi-ticket orders are processed one attendee at a time.
 4. **Create User Profile (`http:MakeRequest`)**: Transforms survey answers into standardized Let's Get Digital fields (company size brackets, industry categories, and ticket-based user tags) and sends a `POST` request to create the attendee profile.
